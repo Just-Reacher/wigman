@@ -39,7 +39,7 @@ export default function Contact({ navigate: _navigate }: ContactProps) {
     },
     {
       label: "Location",
-      value: "Accra, Ghana",
+      value: "Kumasi-Beakwai",
     },
     {
       label: "Working Hours",
