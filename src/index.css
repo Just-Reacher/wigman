@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+/* =========================
+   BASE RESET
+========================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #171717;
+  background: #ffffff;
+  line-height: 1.6;
+}
+
+/* =========================
+   SPACING SYSTEM (GLOBAL RHYTHM)
+========================= */
+section {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+}
+
+/* =========================
+   TYPOGRAPHY CONSISTENCY
+========================= */
+h1, h2, h3, h4 {
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+p {
+  line-height: 1.7;
+}
+
+/* =========================
+   BUTTON SYSTEM (IMPROVED SCALE)
+========================= */
+
+/* Base button */
+button,
+a.button {
+  border-radius: 999px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* SMALL (forms, minor actions) */
+.btn-sm {
+  padding: 10px 16px;
+  font-size: 13px;
+}
+
+/* DEFAULT (most buttons) */
+.btn {
+  padding: 12px 22px;
+  font-size: 14px;
+}
+
+/* LARGE (hero buttons like Shop Now, View Gallery) */
+.btn-lg {
+  padding: 16px 28px;
+  font-size: 15px;
+}
+
+/* PRIMARY */
+.btn-primary {
+  background: #fb7185;
+  color: white;
+  box-shadow: 0 8px 22px rgba(251, 113, 133, 0.25);
+}
+
+.btn-primary:hover {
+  background: #f43f5e;
+  transform: translateY(-2px);
+}
+
+/* SECONDARY */
+.btn-secondary {
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  color: #171717;
+}
+
+.btn-secondary:hover {
+  border-color: #fb7185;
+  color: #fb7185;
+  transform: translateY(-2px);
+}
+
+/* WHATSAPP */
+.btn-whatsapp {
+  background: #25D366;
+  color: white;
+}
+
+.btn-whatsapp:hover {
+  background: #1fae59;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   CARD SYSTEM
+========================= */
+.card {
+  border-radius: 18px;
+  background: white;
+  border: 1px solid #f1f1f1;
+  transition: all 0.25s ease;
+}
+
+.card:hover {
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+  transform: translateY(-4px);
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f5f5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #f9a8b8;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #fb7185;
+}
+
+/* =========================
+   IMAGE HANDLING
+========================= */
+img {
+  display: block;
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+/* =========================
+   ACCESSIBILITY FOCUS
+========================= */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid #fb7185;
+  outline-offset: 3px;
+}
+
+/* =========================
+   DETAILS / FAQ CLEAN STYLE
+========================= */
+details {
+  transition: all 0.2s ease;
+}
+
+details summary {
+  cursor: pointer;
+}
+
+details[open] {
+  background: #fafafa;
+}
+
+/* =========================
+   UTILITY HELPERS
+========================= */
+.container-tight {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.text-muted {
+  color: #6b7280;
+}
+
+.shadow-soft {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+.rounded-xl-soft {
+  border-radius: 16px;
+}
